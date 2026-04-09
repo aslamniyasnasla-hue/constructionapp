@@ -1,0 +1,4 @@
+node_modules/
+app_data.json
+.DS_Store
+public/uploads/
